@@ -1,7 +1,7 @@
 title: "Inference & Deployment Guide"
 description: "From Quantized Model to Production: The Complete Inference & Deployment Guide for AI Researchers"
 baseurl: "/inference"
-url: "https://karam-nus.github.io"
+url: "https://divine-benevolence.github.io"
 
 markdown: kramdown
 highlighter: rouge
