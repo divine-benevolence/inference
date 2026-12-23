@@ -80,12 +80,12 @@
     var cur = -1, from = [0, 0, world.w, world.h], to = from.slice(), t0 = 0, raf = 0, now = from.slice();
     var dots = V.h('div', { class: 'tour-dots', 'aria-hidden': 'true' }, cards.map(function (c, i) { return V.h('i', { on: { click: function () { c.scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' }); } } }); })); stage.appendChild(dots);
     function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
-    function frame(ts) { var p = still ? 1 : Math.min(1, (ts - t0) / 1100), e = ease(p); now = from.map(function (a, i) { return a + (to[i] - a) * e; }); svg.setAttribute('viewBox', now.map(function (n) { return n.toFixed(1); }).join(' ')); if (p < 1) raf = requestAnimationFrame(frame); }
+    function frame(ts) { var p = still ? 1 : Math.min(1, (ts - t0) / 1100), e = ease(p); var q = Math.pow(to[2] / from[2], e), z = Math.abs(to[2] - from[2]) < from[2] * .02 ? e : (from[2] * q - from[2]) / (to[2] - from[2]); now = from.map(function (a, i) { return a + (to[i] - a) * z; }); svg.setAttribute('viewBox', now.map(function (n) { return +n.toPrecision(7); }).join(' ')); if (p < 1) raf = requestAnimationFrame(frame); }
     function go(i) {
       if (i === cur) return; cur = i; var s = world.stops[i] || {}; cancelAnimationFrame(raf); from = now.slice(); to = (s.box || [0, 0, world.w, world.h]).slice(); t0 = performance.now();
       cards.forEach(function (c, j) { c.classList.toggle('on', j === i); }); [].forEach.call(dots.children, function (d, j) { d.classList.toggle('on', j === i); d.classList.toggle('past', j < i); });
       svg.querySelectorAll('.lit').forEach(function (n) { n.classList.remove('lit'); }); svg.classList.toggle('focus', !!(s.on && s.on.length));
-      (s.on || []).forEach(function (id) { var n = svg.querySelector('#' + id); if (n) n.classList.add('lit'); });
+      if (world.enter) world.enter(i, svg); (s.on || []).forEach(function (id) { var n = svg.querySelector('#' + id); if (n) n.classList.add('lit'); });
       svg.setAttribute('data-stop', i); raf = requestAnimationFrame(frame);
     }
     function pick() { var mid = innerHeight * (innerWidth < 900 ? .8 : .55), best = 0, bd = 1e9; cards.forEach(function (c, i) { var r = c.getBoundingClientRect(), d = Math.abs(r.top + r.height / 2 - mid); if (d < bd) { bd = d; best = i; } }); go(best); }

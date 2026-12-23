@@ -57,7 +57,7 @@ Bigger blocks waste more but mean less bookkeeping. Small ones, such as 16 token
 
 Blocks have a second use. If two requests start with the same 3,000 tokens, their first blocks are identical, so one copy can serve both. This is **prefix caching**. SGLang arranges the cache as a tree, which makes shared beginnings easy to find.
 
-<figure class="plate" data-fig="radix"><figcaption>Seven questions’ worth of text, held once. A new question about contract A pays for six tokens and skips 21,000.</figcaption></figure>
+<figure class="plate" data-fig="radix"><figcaption>Four questions’ worth of text, held once. A new question about contract A pays for six tokens and skips 21,000.</figcaption></figure>
 
 It changes how you should write prompts:
 

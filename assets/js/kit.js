@@ -92,8 +92,8 @@
   addEventListener('scroll', hidePop, { passive: true });
   function linkTerms() {
     var art = $('.prose'); if (!art || D.body.classList.contains('no-terms')) return;
-    var map = {}, names = [];
-    G.forEach(function (g, i) { [g.t].concat(g.a || []).forEach(function (n) { map[n.toLowerCase()] = i; names.push(n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); }); });
+    var map = {}, names = [], exact = {};
+    G.forEach(function (g, i) { [g.t].concat(g.a || []).forEach(function (n) { map[n.toLowerCase()] = i; if (/[A-Z]/.test(n.slice(1))) exact[n.toLowerCase()] = n; names.push(n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')); }); });
     names.sort(function (a, b) { return b.length - a.length; });
     var re = new RegExp('(^|[^\\w-])(' + names.join('|') + ')(?![\\w-])', 'i'), used = {}, nodes = [];
     $$('p, li', art).forEach(function (p) {
@@ -104,7 +104,7 @@
       var guard = 0; while (n && guard++ < 6) {
         var m = re.exec(n.data); if (!m) return; var i = map[m[2].toLowerCase()], at = m.index + m[1].length;
         var rest = n.splitText(at + m[2].length);
-        if (!used[i]) { used[i] = 1; var t = n.splitText(at), s = D.createElement('button'); s.type = 'button'; s.className = 'gt'; s.dataset.g = i; s.textContent = m[2]; t.parentNode.replaceChild(s, t); }
+        var ex = exact[m[2].toLowerCase()]; if (!used[i] && (!ex || ex === m[2])) { used[i] = 1; var t = n.splitText(at), s = D.createElement('button'); s.type = 'button'; s.className = 'gt'; s.dataset.g = i; s.textContent = m[2]; t.parentNode.replaceChild(s, t); }
         n = rest;
       }
     });
