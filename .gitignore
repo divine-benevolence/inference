@@ -5,3 +5,5 @@ _site/
 Gemfile.lock
 vendor/
 .bundle/
+__pycache__/
+node_modules/

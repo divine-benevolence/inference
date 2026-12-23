@@ -1,0 +1,8 @@
+# Per-chip numbers for the roofline and pocket labs. mem GB, bw TB/s, pf = dense petaflops at the lowest common precision, w = watts
+- { id: h100, name: "NVIDIA H100", yr: 2022, mem: 80, bw: 3.35, fp8: 1.98, fp4: 0, kind: HBM3, s: nv-blackwell }
+- { id: b200, name: "NVIDIA B200", yr: 2024, mem: 180, bw: 8.0, fp8: 4.5, fp4: 9.0, kind: HBM3e, s: b300-toms }
+- { id: b300, name: "NVIDIA B300", yr: 2025, mem: 288, bw: 8.0, fp8: 4.5, fp4: 13.5, kind: HBM3e, s: nv-blackwell }
+- { id: rubin, name: "NVIDIA Rubin", yr: 2026, mem: 288, bw: 19.2, fp8: 0, fp4: 0, kind: HBM4, s: rubin-cut }
+- { id: mi455, name: "AMD MI455X", yr: 2026, mem: 432, bw: 23.3, fp8: 20, fp4: 40, kind: HBM4, s: mi455 }
+- { id: tpu8i, name: "Google TPU 8i", yr: 2026, mem: 288, bw: 8.6, fp8: 0, fp4: 10.1, kind: HBM3e, s: tpu8 }
+- { id: tr3, name: "AWS Trainium3", yr: 2025, mem: 144, bw: 4.9, fp8: 2.52, fp4: 0, kind: HBM3e, s: customchips }

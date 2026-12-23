@@ -1,0 +1,45 @@
+- { t: Prefill, d: "Reading the whole prompt in one pass, before the first word of the answer.", u: /prefill_and_decode }
+- { t: Decode, d: "Making the answer, one token per pass.", u: /prefill_and_decode }
+- { t: Token, a: [tokens], d: "A piece of text the model treats as one unit: a word, part of a word, or a symbol. In English about three quarters of a word.", u: /prefill_and_decode }
+- { t: KV cache, d: "The keys and values saved for every token so far, so that they need not be worked out again.", u: /kv_cache }
+- { t: PagedAttention, d: "Keeping the KV cache in small blocks handed out as needed, like an operating system’s pages.", u: /kv_cache }
+- { t: Prefix caching, a: [prefix cache], d: "Reusing the cache when a new prompt begins with text already processed.", u: /kv_cache }
+- { t: Grouped-query attention, a: [GQA], d: "Several attention heads share one set of keys and values, which makes the cache smaller.", u: /kv_cache }
+- { t: Preemption, a: [preempted, preemptions], d: "Pausing a request and dropping its cache to make room, then recomputing it later.", u: /kv_cache }
+- { t: Continuous batching, d: "Deciding again at every step who is in the batch, so finished requests leave and new ones join at once.", u: /batching }
+- { t: Chunked prefill, d: "Cutting a long prompt into slices and mixing them with other people’s decode steps.", u: /batching }
+- { t: Speculative decoding, d: "A quick draft guesses several tokens and the large model checks them in one pass.", u: /speculative_decoding }
+- { t: Acceptance rate, a: [acceptance], d: "The share of guessed tokens that the large model agrees with.", u: /speculative_decoding }
+- { t: Engine, a: [engines], d: "The program that runs the token loop for many requests and manages the cache: vLLM, SGLang, llama.cpp and others.", u: /03_inference_engines }
+- { t: Runtime, a: [runtimes], d: "The program that executes a model’s operations in order and manages their memory.", u: /04_runtimes_and_backends }
+- { t: Backend, a: [backends], d: "The set of kernels for one kind of hardware.", u: /04_runtimes_and_backends }
+- { t: Execution provider, a: [execution providers], d: "ONNX Runtime’s name for a backend that can claim parts of a graph.", u: /04_runtimes_and_backends }
+- { t: NPU, a: [NPUs], d: "Neural processing unit. A small, efficient processor for a fixed set of neural-network operations.", u: /10_edge_and_embedded }
+- { t: Kernel, a: [kernels], d: "A small program that performs one operation on the accelerator.", u: /11_compiler_stack }
+- { t: Fusion, a: [fused kernel, fuse operations], d: "Joining several operations into one kernel so that results stay out of main memory.", u: /11_compiler_stack }
+- { t: Graph break, a: [graph breaks], d: "A place where torch.compile cannot follow the Python code and returns to ordinary execution.", u: /11_compiler_stack }
+- { t: safetensors, d: "A file format that holds only a header and raw numbers. Safe and quick to load.", u: /08_model_formats }
+- { t: GGUF, d: "llama.cpp’s single-file format: weights, tokenizer and settings together.", u: /08_model_formats }
+- { t: ONNX, d: "A neutral file format for a model’s graph and weights.", u: /08_model_formats }
+- { t: Quantization, d: "Storing numbers in fewer bits, with a scale to recover their approximate size.", u: /06_quantization_to_deployment }
+- { t: Calibration, a: [calibrate], d: "Running sample text through a model to learn the range of its activations.", u: /06_quantization_to_deployment }
+- { t: Activations, a: [activation], d: "The numbers that flow between layers while the model runs, as opposed to the weights, which are fixed.", u: /06_quantization_to_deployment }
+- { t: FP8, d: "An 8-bit floating-point number. Its steps are fine near zero and coarse far from it.", u: /06_quantization_to_deployment }
+- { t: NVFP4, d: "NVIDIA’s 4-bit floating format with a shared scale for each group of 16 values.", u: /06_quantization_to_deployment }
+- { t: MXFP4, d: "The open 4-bit floating format, with a power-of-two scale for each group of 32 values.", u: /06_quantization_to_deployment }
+- { t: HBM, d: "High-bandwidth memory. Stacks of memory placed beside the processor and joined by a very wide connection.", u: /05_hardware_landscape }
+- { t: SRAM, d: "Fast memory built into the chip itself. Little of it fits, and it is read at enormous speed.", u: /05_hardware_landscape }
+- { t: Memory bandwidth, a: [bandwidth], d: "How many bytes a second can move between memory and the multipliers.", u: /05_hardware_landscape }
+- { t: Mixture-of-experts, a: [mixture of experts, MoE], d: "A model with many alternative sub-networks, of which only a few are used for each token.", u: /prefill_and_decode }
+- { t: LoRA, d: "A small add-on that changes a model’s behaviour without altering its main weights.", u: /03_inference_engines }
+- { t: Gateway, d: "The front door: keys, limits, and choosing which model a request is for.", u: /09_serving_and_middleware }
+- { t: Replica, a: [replicas], d: "One of several identical running copies of a model.", u: /09_serving_and_middleware }
+- { t: Disaggregation, a: [disaggregated], d: "Running prefill and decode on separate machines.", u: /disaggregated_serving }
+- { t: RDMA, d: "A network feature that writes straight into another machine’s memory without troubling its processor.", u: /disaggregated_serving }
+- { t: TTFT, a: [time to first token], d: "Time to first token. It includes waiting in the queue and prefill.", u: /measuring }
+- { t: ITL, a: [TPOT], d: "Inter-token latency, the pause between one token and the next. TPOT is its average over an answer.", u: /measuring }
+- { t: Goodput, d: "Requests per second that met every latency target.", u: /measuring }
+- { t: Throughput, d: "Total tokens per second from a machine, for everyone together.", u: /measuring }
+- { t: p99, a: [p95], d: "The time that 99% of requests beat. The unlucky 1% waited longer.", u: /measuring }
+- { t: Perplexity, d: "A measure of how surprised a model is by real text. Lower is better. It can miss damage that shows up in tasks.", u: /06_quantization_to_deployment }
+- { t: Chat template, d: "The exact way messages are joined into one string for the model. The wrong one ruins good weights.", u: /12_practical_code_guide }

@@ -1,0 +1,83 @@
+attention: { title: "Attention Is All You Need", url: "https://arxiv.org/abs/1706.03762", by: "Vaswani et al.", year: 2017, kind: "Papers" }
+orca: { title: "Orca: A Distributed Serving System for Transformer-Based Generative Models", url: "https://www.usenix.org/conference/osdi22/presentation/yu", by: "Yu et al., OSDI", year: 2022, kind: "Papers" }
+vllm-paper: { title: "Efficient Memory Management for Large Language Model Serving with PagedAttention", url: "https://arxiv.org/abs/2309.06180", by: "Kwon et al., SOSP", year: 2023, kind: "Papers" }
+sglang-paper: { title: "SGLang: Efficient Execution of Structured Language Model Programs", url: "https://arxiv.org/abs/2312.07104", by: "Zheng et al.", year: 2023, kind: "Papers" }
+sarathi: { title: "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve", url: "https://arxiv.org/abs/2403.02310", by: "Agrawal et al., OSDI", year: 2024, kind: "Papers" }
+distserve: { title: "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving", url: "https://arxiv.org/abs/2401.09670", by: "Zhong et al., OSDI", year: 2024, kind: "Papers" }
+splitwise: { title: "Splitwise: Efficient Generative LLM Inference Using Phase Splitting", url: "https://arxiv.org/abs/2311.18677", by: "Patel et al., ISCA", year: 2024, kind: "Papers" }
+mooncake: { title: "Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving", url: "https://arxiv.org/abs/2407.00079", by: "Qin et al.", year: 2024, kind: "Papers" }
+gqa: { title: "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints", url: "https://arxiv.org/abs/2305.13245", by: "Ainslie et al.", year: 2023, kind: "Papers" }
+mla: { title: "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model", url: "https://arxiv.org/abs/2405.04434", by: "DeepSeek-AI", year: 2024, kind: "Papers" }
+llama3: { title: "The Llama 3 Herd of Models", url: "https://arxiv.org/abs/2407.21783", by: "Grattafiori et al.", year: 2024, kind: "Papers" }
+kivi: { title: "KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache", url: "https://arxiv.org/abs/2402.02750", by: "Liu et al.", year: 2024, kind: "Papers" }
+spec: { title: "Fast Inference from Transformers via Speculative Decoding", url: "https://arxiv.org/abs/2211.17192", by: "Leviathan, Kalman, Matias", year: 2022, kind: "Papers" }
+spec-chen: { title: "Accelerating Large Language Model Decoding with Speculative Sampling", url: "https://arxiv.org/abs/2302.01318", by: "Chen et al.", year: 2023, kind: "Papers" }
+medusa: { title: "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads", url: "https://arxiv.org/abs/2401.10774", by: "Cai et al.", year: 2024, kind: "Papers" }
+eagle3: { title: "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test", url: "https://arxiv.org/abs/2503.01840", by: "Li et al.", year: 2025, kind: "Papers" }
+dflash: { title: "DFlash: Block Diffusion for Flash Speculative Decoding", url: "https://arxiv.org/abs/2602.06036", by: "ICML", year: 2026, kind: "Papers" }
+gptq: { title: "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers", url: "https://arxiv.org/abs/2210.17323", by: "Frantar et al.", year: 2022, kind: "Papers" }
+awq: { title: "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration", url: "https://arxiv.org/abs/2306.00978", by: "Lin et al.", year: 2023, kind: "Papers" }
+smoothquant: { title: "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models", url: "https://arxiv.org/abs/2211.10438", by: "Xiao et al.", year: 2022, kind: "Papers" }
+llmint8: { title: "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale", url: "https://arxiv.org/abs/2208.07339", by: "Dettmers et al.", year: 2022, kind: "Papers" }
+roofline: { title: "Roofline: An Insightful Visual Performance Model for Multicore Architectures", url: "https://doi.org/10.1145/1498765.1498785", by: "Williams, Waterman, Patterson", year: 2009, kind: "Papers" }
+tail: { title: "The Tail at Scale", url: "https://doi.org/10.1145/2408776.2408794", by: "Dean, Barroso", year: 2013, kind: "Papers" }
+triton-paper: { title: "Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations", url: "https://doi.org/10.1145/3315508.3329973", by: "Tillet, Kung, Cox", year: 2019, kind: "Papers" }
+pt2: { title: "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation", url: "https://doi.org/10.1145/3620665.3640366", by: "Ansel et al., ASPLOS", year: 2024, kind: "Papers" }
+tvm-paper: { title: "TVM: An Automated End-to-End Optimizing Compiler for Deep Learning", url: "https://arxiv.org/abs/1802.04799", by: "Chen et al.", year: 2018, kind: "Papers" }
+mlir: { title: "MLIR: A Compiler Infrastructure for the End of Moore's Law", url: "https://arxiv.org/abs/2002.11054", by: "Lattner et al.", year: 2020, kind: "Papers" }
+vllm-readme: { title: "vLLM", url: "https://github.com/vllm-project/vllm", by: "vLLM project", year: 2026, kind: "Project documentation and code" }
+vllm-opt: { title: "vLLM: optimization and tuning", url: "https://github.com/vllm-project/vllm/blob/v0.35.0/docs/configuration/optimization.md", by: "vLLM project, v0.35.0", year: 2026, kind: "Project documentation and code" }
+vllm-spec: { title: "vLLM: speculative decoding", url: "https://github.com/vllm-project/vllm/blob/v0.35.0/docs/features/speculative_decoding/README.md", by: "vLLM project, v0.35.0", year: 2026, kind: "Project documentation and code" }
+vllm-quant: { title: "vLLM: quantization", url: "https://github.com/vllm-project/vllm/blob/v0.35.0/docs/features/quantization/README.md", by: "vLLM project, v0.35.0", year: 2026, kind: "Project documentation and code" }
+vllm-metrics: { title: "vLLM: metrics source", url: "https://github.com/vllm-project/vllm/blob/v0.35.0/vllm/v1/metrics/loggers.py", by: "vLLM project, v0.35.0", year: 2026, kind: "Project documentation and code" }
+sglang-readme: { title: "SGLang", url: "https://github.com/sgl-project/sglang", by: "SGLang project", year: 2026, kind: "Project documentation and code" }
+trtllm-readme: { title: "TensorRT-LLM", url: "https://github.com/NVIDIA/TensorRT-LLM", by: "NVIDIA", year: 2026, kind: "Project documentation and code" }
+dynamo-readme: { title: "NVIDIA Dynamo", url: "https://github.com/ai-dynamo/dynamo", by: "NVIDIA", year: 2026, kind: "Project documentation and code" }
+llmd: { title: "llm-d", url: "https://github.com/llm-d/llm-d", by: "llm-d project, CNCF", year: 2026, kind: "Project documentation and code" }
+kserve: { title: "KServe", url: "https://github.com/kserve/kserve", by: "KServe project", year: 2026, kind: "Project documentation and code" }
+igw: { title: "Gateway API Inference Extension", url: "https://github.com/kubernetes-sigs/gateway-api-inference-extension", by: "Kubernetes SIGs", year: 2026, kind: "Project documentation and code" }
+triton-server: { title: "Triton Inference Server", url: "https://github.com/triton-inference-server/server", by: "NVIDIA", year: 2026, kind: "Project documentation and code" }
+tgi-readme: { title: "Text Generation Inference", url: "https://github.com/huggingface/text-generation-inference", by: "Hugging Face", year: 2025, kind: "Project documentation and code" }
+llamacpp: { title: "llama.cpp", url: "https://github.com/ggml-org/llama.cpp", by: "ggml-org", year: 2026, kind: "Project documentation and code" }
+llamacpp-server: { title: "llama.cpp: server options", url: "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md", by: "ggml-org", year: 2026, kind: "Project documentation and code" }
+llamacpp-quant: { title: "llama.cpp: quantize", url: "https://github.com/ggml-org/llama.cpp/blob/master/tools/quantize/README.md", by: "ggml-org", year: 2026, kind: "Project documentation and code" }
+gguf: { title: "GGUF specification", url: "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md", by: "ggml-org", year: 2026, kind: "Project documentation and code" }
+safetensors: { title: "safetensors", url: "https://github.com/huggingface/safetensors", by: "Hugging Face", year: 2026, kind: "Project documentation and code" }
+onnx: { title: "Open Neural Network Exchange", url: "https://github.com/onnx/onnx", by: "LF AI & Data", year: 2026, kind: "Project documentation and code" }
+ort: { title: "ONNX Runtime", url: "https://github.com/microsoft/onnxruntime", by: "Microsoft", year: 2026, kind: "Project documentation and code" }
+openvino: { title: "OpenVINO", url: "https://github.com/openvinotoolkit/openvino", by: "Intel", year: 2026, kind: "Project documentation and code" }
+executorch-readme: { title: "ExecuTorch", url: "https://github.com/pytorch/executorch", by: "PyTorch", year: 2026, kind: "Project documentation and code" }
+litert-readme: { title: "LiteRT", url: "https://github.com/google-ai-edge/LiteRT", by: "Google", year: 2026, kind: "Project documentation and code" }
+mlx: { title: "MLX", url: "https://github.com/ml-explore/mlx", by: "Apple", year: 2026, kind: "Project documentation and code" }
+tflm: { title: "TensorFlow Lite for Microcontrollers", url: "https://github.com/tensorflow/tflite-micro", by: "Google", year: 2026, kind: "Project documentation and code" }
+vela: { title: "Ethos-U Vela", url: "https://pypi.org/project/ethos-u-vela/", by: "Arm", year: 2026, kind: "Project documentation and code" }
+drpai: { title: "DRP-AI TVM", url: "https://github.com/renesas-rz/rzv_drp-ai_tvm", by: "Renesas", year: 2026, kind: "Project documentation and code" }
+llmcompressor: { title: "LLM Compressor", url: "https://github.com/vllm-project/llm-compressor", by: "vLLM project", year: 2026, kind: "Project documentation and code" }
+autoawq: { title: "AutoAWQ (deprecated)", url: "https://github.com/casper-hansen/AutoAWQ", by: "Hansen", year: 2025, kind: "Project documentation and code" }
+modelopt: { title: "NVIDIA Model Optimizer", url: "https://github.com/NVIDIA/Model-Optimizer", by: "NVIDIA", year: 2026, kind: "Project documentation and code" }
+triton-lang: { title: "Triton language and compiler", url: "https://github.com/triton-lang/triton", by: "Triton project", year: 2026, kind: "Project documentation and code" }
+xla: { title: "OpenXLA", url: "https://github.com/openxla/xla", by: "OpenXLA", year: 2026, kind: "Project documentation and code" }
+iree: { title: "IREE", url: "https://github.com/iree-org/iree", by: "IREE project", year: 2026, kind: "Project documentation and code" }
+cutlass: { title: "CUTLASS", url: "https://github.com/NVIDIA/cutlass", by: "NVIDIA", year: 2026, kind: "Project documentation and code" }
+ck: { title: "Composable Kernel", url: "https://github.com/ROCm/composable_kernel", by: "AMD", year: 2026, kind: "Project documentation and code" }
+lmeval: { title: "Language Model Evaluation Harness", url: "https://github.com/EleutherAI/lm-evaluation-harness", by: "EleutherAI", year: 2026, kind: "Measurement and standards" }
+aiperf: { title: "AIPerf", url: "https://github.com/ai-dynamo/aiperf", by: "NVIDIA", year: 2026, kind: "Measurement and standards" }
+guidellm: { title: "GuideLLM", url: "https://github.com/vllm-project/guidellm", by: "vLLM project", year: 2026, kind: "Measurement and standards" }
+inferencex: { title: "InferenceX", url: "https://inferencex.semianalysis.com/", by: "SemiAnalysis", year: 2026, kind: "Measurement and standards" }
+amd-perf: { title: "The many aspects of inference performance", url: "https://www.amd.com/en/developer/resources/technical-articles/2026/the-many-aspects-of-inference-performance.html", by: "AMD", year: 2026, kind: "Measurement and standards" }
+nv-blackwell: { title: "Inside NVIDIA Blackwell Ultra", url: "https://developer.nvidia.com/blog/inside-nvidia-blackwell-ultra-the-chip-powering-the-ai-factory-era/", by: "NVIDIA", year: 2025, kind: "Hardware" }
+nv-dflash: { title: "Boost Inference Performance on NVIDIA Blackwell Using DFlash Speculative Decoding", url: "https://developer.nvidia.com/blog/boost-inference-performance-up-to-15x-on-nvidia-blackwell-using-dflash-speculative-decoding/", by: "NVIDIA", year: 2026, kind: "Hardware" }
+lpx: { title: "NVIDIA Groq 3 LPX", url: "https://www.nvidia.com/en-us/data-center/lpx/", by: "NVIDIA", year: 2026, kind: "Hardware" }
+tpu8: { title: "TPU 8t and TPU 8i technical deep dive", url: "https://cloud.google.com/blog/products/compute/tpu-8t-and-tpu-8i-technical-deep-dive", by: "Google Cloud", year: 2026, kind: "Hardware" }
+thor: { title: "Jetson Thor", url: "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/", by: "NVIDIA", year: 2025, kind: "Hardware" }
+m5: { title: "Apple M5", url: "https://en.wikipedia.org/wiki/Apple_M5", by: "Wikipedia", year: 2026, kind: "Hardware" }
+pypi: { title: "Python Package Index", url: "https://pypi.org/", by: "PyPI", year: 2026, kind: "Background and tools used to build this site" }
+fonts: { title: "Overpass, Overpass Mono and Gentium Book Plus", url: "https://fonts.google.com/", by: "Red Hat; SIL International", year: 2026, kind: "Background and tools used to build this site" }
+jekyll: { title: "Jekyll and GitHub Pages", url: "https://jekyllrb.com/", by: "Jekyll project", year: 2026, kind: "Background and tools used to build this site" }
+playwright: { title: "Playwright", url: "https://playwright.dev/", by: "Microsoft", year: 2026, kind: "Background and tools used to build this site" }
+rubin-cut: { title: "Nvidia quietly lowers Vera Rubin HBM4 bandwidth", url: "https://wccftech.com/nvidia-quietly-lowers-vera-rubin-hbm4-bandwidth-by-up-to-26-nvlink-speeds-also-reduced/", by: "Wccftech", year: 2026, kind: "Hardware" }
+mi455: { title: "AMD launches MI455X and Helios", url: "https://xenospectrum.com/en/amd-mi455x-helios-launch/", by: "XenoSpectrum", year: 2026, kind: "Hardware" }
+b300-toms: { title: "Nvidia announces Blackwell Ultra B300", url: "https://www.tomshardware.com/pc-components/gpus/nvidia-announces-blackwell-ultra-b300-1-5x-faster-than-b200-with-288gb-hbm3e-and-15-pflops-dense-fp4", by: "Tom's Hardware", year: 2025, kind: "Hardware" }
+customchips: { title: "Hyperscaler custom AI chips in 2026: Trainium, TPU, Maia, MTIA", url: "https://www.spheron.network/blog/hyperscaler-custom-ai-chips-2026-trainium-tpu-maia-mtia-vs-nvidia-gpu/", by: "Spheron", year: 2026, kind: "Hardware" }
+llmd-v1: { title: "llm-d v1.0", url: "https://llm-d.ai/blog/llm-d-v1.0-state-of-the-art-inference-ready-for-day-2", by: "llm-d project", year: 2026, kind: "Project documentation and code" }
+tokenomics: { title: "Unpacking the deceptively simple science of tokenomics", url: "https://theregister.com/on-prem/2026/03/07/unpacking-the-deceptively-simple-science-of-tokenomics/5228181", by: "The Register", year: 2026, kind: "Measurement and standards" }

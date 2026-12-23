@@ -1,0 +1,12 @@
+short: Inference
+brand: Inference
+key: inf
+default_theme: day
+themes: [[day, Terminal], [sepia, Sepia], [night, Night], [signature, Departures], [blueprint, Blueprint], [phosphor, Phosphor], [amber, Amber], [neon, Neon]]
+fonts: "https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Overpass:wght@400;500;600;700;800;900&family=Overpass+Mono:wght@400;500;600;700&display=swap"
+prev: Previous stop
+next: Next stop
+ten_title: Told to a ten-year-old
+search_hint: "Search: KV cache, GGUF, TTFT, vLLM…"
+glossary_url: /02_glossary_and_concept_map
+colophon: "Set in Overpass and Gentium Book Plus. Version numbers come from PyPI, hardware numbers from vendor pages or dated reporting, and every lab's arithmetic is tested. Vendor speed-ups are marked as claims."

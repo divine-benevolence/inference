@@ -1,0 +1,41 @@
+- part: Start here
+  line: 0
+  pages:
+    - { title: Home, url: / }
+    - { title: The Big Picture, url: /big_picture }
+    - { title: The Interchange, url: /interchange }
+- part: How an answer is made
+  line: 1
+  pages:
+    - { n: 1, title: Seven floors, url: /01_grand_overview }
+    - { n: 2, title: Prefill and decode, url: /prefill_and_decode }
+    - { n: 3, title: The KV cache, url: /kv_cache }
+    - { n: 4, title: Batching and scheduling, url: /batching }
+    - { n: 5, title: Speculative decoding, url: /speculative_decoding }
+- part: The software that makes it
+  line: 2
+  pages:
+    - { n: 6, title: Inference engines, url: /03_inference_engines }
+    - { n: 7, title: Runtimes and backends, url: /04_runtimes_and_backends }
+    - { n: 8, title: The compiler stack, url: /11_compiler_stack }
+    - { n: 9, title: Model formats, url: /08_model_formats }
+    - { n: 10, title: From quantized model to production, url: /06_quantization_to_deployment }
+- part: The chips underneath
+  line: 3
+  pages:
+    - { n: 11, title: The hardware landscape, url: /05_hardware_landscape }
+    - { n: 12, title: Edge and embedded, url: /10_edge_and_embedded }
+- part: Serving it to people
+  line: 5
+  pages:
+    - { n: 13, title: Serving and middleware, url: /09_serving_and_middleware }
+    - { n: 14, title: Splitting prefill from decode, url: /disaggregated_serving }
+    - { n: 15, title: Measuring speed and cost, url: /measuring }
+    - { n: 16, title: The runbook, url: /12_practical_code_guide }
+    - { n: 17, title: Who builds what, url: /07_company_landscape }
+- part: Reference
+  line: 6
+  pages:
+    - { title: The lab bench, url: /labs }
+    - { title: Glossary, url: /02_glossary_and_concept_map }
+    - { title: Sources & further reading, url: /sources }
